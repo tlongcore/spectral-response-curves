@@ -2,7 +2,7 @@
 
 A database of visual spectral response curves for wildlife species, derived from electroretinograms and other electrophysiological recordings, optical measurements, and behavioral studies.
 
-**Version 2.0** (December 2026). Version 1.0 (October 2023, tag `1.0`) accompanied:
+**Version 2.0** (December 2026), https://doi.org/10.5281/zenodo.25805022. Version 1.0 (October 2023, tag `1.0`), https://doi.org/10.5281/zenodo.8432683, accompanied:
 
 Longcore, Travis. 2023. A Compendium of Photopigment Peak Sensitivities and Visual Spectral Response Curves of Terrestrial Wildlife to Guide Design of Outdoor Nighttime Lighting. Basic and Applied Ecology 73:40–50. https://doi.org/10.1016/j.baae.2023.09.002
 
@@ -31,4 +31,6 @@ Curves of one species are averaged, then the species of each genus, then the gen
 Blank sensitivity cells mean not measured. `SpectralResponseCurves.txt` and `CurveMetadata.csv` are UTF-8 with a byte order mark. In `SummaryCurves.csv`, `basis` is `energy` (per unit radiant power) or `published` (units of the source, mostly per photon).
 
 ## License
-CC BY-NC 4.0, as version 1.0. Please cite Longcore (2023) and this version.
+CC BY-NC 4.0, as version 1.0. Please cite Longcore (2023) and this version:
+
+Longcore, T. 2026. tlongcore/spectral-response-curves: Version 2.0 [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25805022
