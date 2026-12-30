@@ -1,0 +1,19 @@
+{
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Longcore, Travis",
+      "affiliation": "University of California, Los Angeles"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.baae.2023.09.002",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}
